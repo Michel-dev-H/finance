@@ -1,0 +1,5 @@
+{
+  "name": "FinancePro PWA",
+  "description": "A feature-rich personal finance controller designed as a mobile-first Progressive Web App with offline support and local storage.",
+  "requestFramePermissions": []
+}
